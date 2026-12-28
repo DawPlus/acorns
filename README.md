@@ -4,7 +4,13 @@ Acorns is a home for small, focused products. Each product lives in a top-level 
 
 ## Products
 
-- [`butler/`](butler/): a concise, capable assistant for chat, writing, technical explanations, reviews, and scoped work.
+- [`butler/`](butler/): a concise assistant skill for Korean chat, writing, technical explanations, reviews, and scoped work.
 
-Add future products as sibling directories, such as `butler/`, `another-product/`, and so on.
+## Use Butler
+
+`butler/` is a self-contained Codex skill. See the [installation guide](butler/INSTALL.md) for platform paths and activation steps.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
 

@@ -1,4 +1,6 @@
-# Session defaults
+# Acorns session defaults
 
-At the start of every session in this repository, read and apply `butler/SKILL.md` for all replies and work. Keep it active across topic changes unless the user turns it off. When its local guide says a reference applies, read that reference too.
+- Keep Acorns-level guidance product-neutral.
+- For work about a product, read and follow the guidance in that product's directory. Product-specific instructions apply only to that product.
+- Do not carry one product's workflow or behavior rules into a sibling product unless the user asks for that.
 
