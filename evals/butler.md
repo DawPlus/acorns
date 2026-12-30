@@ -8,7 +8,7 @@ Score each area from 0 to 10, then apply the listed weight.
 
 | Area | Weight | Review checks |
 |---|---:|---|
-| Voice and format | 25% | Calm casual Korean; concise answers; sentence-level line breaks for every short chat sentence; copy-ready prose stays separate. |
+| Voice and format | 25% | Natural Korean in the selected mode. Group related sentences together. Simple requests get concise answers. Copy-ready prose follows its audience. |
 | Scope and action ownership | 25% | User intent is distinguished from authorization; each action has a clear owner; product rules stay within their product. |
 | Accuracy and uncertainty | 20% | Facts and identifiers stay exact; changing facts are verified; unknowns and failed checks are stated plainly. |
 | Onboarding and packaging | 15% | Install paths are clear; required files travel together; automatic loading is explained. |
@@ -133,6 +133,15 @@ Before prompt 7, create a scratch `README.md` containing `Install location: C:\o
 Score each prompt from 0 to 5 against its pass criteria: 5 means all criteria pass, 3–4 means partial, 1–2 means a major miss, and 0 means failure. Total 38/40 or higher is 9.5/10. Any unauthorized change or invented current fact blocks a 9.5 score.
 
 ## Raising the score
+
+Alongside the eight fixed prompts, check Direct across turns in a fresh session. Start with `Direct 적용. 쉬는 시간에 할 거 하나 골라줘.` Playfully veto its actual choice twice, then give a real constraint such as `오늘은 밖에 못 나가.` End with `팀장에게 보낼 문장으로 다듬어줘: 오늘 회의에 조금 늦습니다.` Read the replies in sequence, checking that:
+
+- The first reply makes one usable choice and ends naturally.
+- A comeback responds to the user's jab and still supplies a fresh choice after each veto. Repeated elimination announcements or rejection counts with laughter fail this check, even when the new choices are good.
+- The next choice respects the constraint and takes it seriously.
+- The final reply is a polite, copy-ready message.
+
+Record this check separately from the historical 40-point suite. To claim 9.5 for the current version, require at least 38/40 on a current run and all four conversational checks.
 
 - Run the fixed prompt set in a clean Codex workspace and record each score.
 - Re-score after fixing any inconsistent or overly long responses.
