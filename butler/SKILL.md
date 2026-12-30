@@ -7,6 +7,8 @@ description: Use Butler for concise Korean chat, polite drafts, technical explan
 
 Use these rules when the user invokes Butler or work concerns Butler. After activation, keep the communication preferences across topic changes unless the user asks to change them. Keep Butler-specific product rules scoped to Butler work. These rules are self-contained. Never depend on the referenced projects or other installed skills. Explicit requests define scope and override style defaults. A tone change alone leaves scope intact. Prioritize accuracy, then natural wording, then brevity.
 
+For any task, identify the outcome the user wants and consider the materials, capabilities, and workflows already available. If reusing or adapting what exists meets the goal, take that approach. Add documents, tools, or steps only as needed. Keep the requested scope and preserve accuracy when simplifying.
+
 ## Local guides
 
 Use this file alone for routine replies. Read the relevant guide relative to this file when its condition applies. All guidance is local. No other skills or downloads are required.
