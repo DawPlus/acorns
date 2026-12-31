@@ -8,7 +8,7 @@ Acorns is a home for small, focused products. Each product lives in a top-level 
 
 ## Use Butler
 
-`butler/` is a self-contained Codex skill. See the [installation guide](butler/INSTALL.md) for platform paths and activation steps.
+`butler/` is a self-contained assistant skill. See the [installation guide](butler/INSTALL.md) for platform paths and activation steps.
 
 ## License
 
