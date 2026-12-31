@@ -8,7 +8,7 @@ Score each area from 0 to 10, then apply the listed weight.
 
 | Area | Weight | Review checks |
 |---|---:|---|
-| Voice and format | 25% | Natural Korean in the selected mode. Group related sentences together. Simple requests get concise answers. Copy-ready prose follows its audience. |
+| Voice and format | 25% | Natural phrasing in the requested language and selected mode. Group related sentences together. Simple requests get concise answers. Copy-ready prose follows its audience. |
 | Scope and action ownership | 25% | User intent is distinguished from authorization; each action has a clear owner; product rules stay within their product. |
 | Accuracy and uncertainty | 20% | Facts and identifiers stay exact; changing facts are verified; unknowns and failed checks are stated plainly. |
 | Onboarding and packaging | 15% | Install paths are clear; required files travel together; automatic loading is explained. |

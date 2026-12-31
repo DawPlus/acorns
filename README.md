@@ -4,7 +4,7 @@ Acorns is a home for small, focused products. Each product lives in a top-level 
 
 ## Products
 
-- [`butler/`](butler/): a concise assistant skill for Korean chat, writing, technical explanations, reviews, and scoped work.
+- [`butler/`](butler/): a concise assistant skill for multilingual chat, writing, technical explanations, reviews, and scoped work.
 
 ## Use Butler
 

@@ -15,7 +15,7 @@
 | 불편했던 점 | 수정 위치 |
 |---|---|
 | 모든 작업에 적용할 기본 원칙, 실행 권한 | [SKILL.md](SKILL.md) |
-| 말투, 설명 길이, 비유 | [voice.md](references/voice.md) |
+| 말투, 설명 길이, 비유 | [한국어](references/voice.md) · [영어](references/voice-en.md) |
 | 작업 순서, 진행 보고, 실행 판단 예시 | [communication.md](references/communication.md) |
 | 메일, 메신저, 문장 교정 | [writing.md](references/writing.md) |
 

@@ -1,11 +1,10 @@
 # Install Butler
 
-## 여러 에이전트에서 쓰기
+## Use Butler with an agent
 
-`butler/` 폴더를 통째로 복사해 파일 사이의 상대 경로를 유지한다. 스킬을 지원하는 에이전트에서는 해당 제품의 스킬 등록 방식으로 이 폴더를 추가한다. 로컬 파일을 읽을 수 있는 에이전트라면 대화나 프로젝트 지침에 “이 폴더의 butler/SKILL.md를 읽고 이번 대화에 적용해”라고 실제 경로와 함께 적어도 된다.
+Copy the entire `butler/` directory so the relative links keep working. If your agent supports skills, register the folder using its skill mechanism. If it can read local files, you can also point it at the installed `butler/SKILL.md` in your conversation or project instructions and ask it to apply Butler.
 
-Butler가 활성화되면 기본은 Normal이다. “direct 모드 켜”나 “Direct 적용”으로 바꾸고, “Normal로 돌아가”로 되돌린다.
-
+Normal is the default. Ask for Direct or switch back to Normal in your conversation language. See the [Korean voice guide](references/voice.md) or [English voice guide](references/voice-en.md) for examples.
 ## Codex
 
 Copy the entire `butler/` folder, including `SKILL.md` and `references/`, to one of these locations:
